@@ -1,6 +1,6 @@
 cask "assistbar" do
   version "1.0"
-  sha256 "dee1422533d77924bf1fe2f2326e934012ea01be7afa812721ace95d7bbe1073"
+  sha256 "36db85bce75dbedea89d1de606fadd82866c40344652c89b11eceb786c0d70ae"
 
   url "https://github.com/robsonke/AssistBar/releases/download/v#{version}/AssistBar-#{version}.zip"
   name "AssistBar"
